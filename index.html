@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigar Sultana | Premium Real Estate Agent</title>
+    <meta name="description"
+        content="Nigar Sultana is a trusted real estate advisor delivering exceptional service, unparalleled market knowledge, and outstanding results in New York.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            /* Color Palette */
+            --primary: #0A1128;
+            /* Deep Navy */
+            --secondary: #162241;
+            /* Lighter Navy */
+            --accent: #D4AF37;
+            /* Classic Gold */
+            --accent-light: #F3D267;
+            --accent-dark: #A68624;
+            --bg-light: #FAFAFA;
+            --bg-white: #FFFFFF;
+            --text-dark: #1E293B;
+            --text-body: #475569;
+            --text-light: #F8FAFC;
+            --text-muted: #94A3B8;
+
+            /* Shadows & Effects */
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+            --shadow-gold: 0 10px 25px -5px rgba(212, 175, 55, 0.25);
+            --glass-bg: rgba(10, 17, 40, 0.85);
+
+            /* Transitions */
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+            /* Typography */
+            --font-sans: 'Outfit', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+        }
+
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--text-body);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-serif);
+            color: var(--text-dark);
+            line-height: 1.2;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Reusable Components */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-padding {
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-subtitle {
+            color: var(--accent);
+            font-family: var(--font-sans);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+
+        .section-desc {
+            max-width: 600px;
+            margin: 0 auto;
+            color: var(--text-body);
+            font-size: 1.125rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            font-family: var(--font-sans);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 4px;
+            transition: var(--transition-normal);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--primary);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-light);
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px -5px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 1px solid var(--accent);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--accent-light);
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: var(--transition-normal);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            transition: var(--transition-fast);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: var(--transition-normal);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .mobile-menu-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: var(--primary);
+            z-index: 999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition-normal);
+        }
+
+        .mobile-menu-overlay.active {
+            opacity: 1;
+        }
+
+        .mobile-nav-links {
+            list-style: none;
+            text-align: center;
+        }
+
+        .mobile-nav-links li {
+            margin: 1.5rem 0;
+        }
+
+        .mobile-nav-links a {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--text-light);
+            transition: var(--transition-fast);
+        }
+
+        .mobile-nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        /* Abstract Patterns */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: 1;
+        }
+
+        .hero-blob-1 {
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0) 70%);
+            filter: blur(40px);
+            z-index: 1;
+            animation: float 8s infinite alternate ease-in-out;
+        }
+
+        .hero-blob-2 {
+            position: absolute;
+            bottom: -10%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+            filter: blur(40px);
+            z-index: 1;
+            animation: float 12s infinite alternate-reverse ease-in-out;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text-box h1 {
+            color: var(--text-light);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .hero-text-box h1 span {
+            color: var(--accent);
+            display: block;
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .hero-text-box p {
+            color: var(--text-muted);
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            max-width: 90%;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .hero-image-box {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            width: 400px;
+            height: 500px;
+            border-radius: 20px 100px 20px 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            z-index: 2;
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .hero-image-decor {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--accent);
+            border-radius: 20px 100px 20px 20px;
+            z-index: 1;
+        }
+
+        /* Stats Section */
+        .stats {
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+            padding: 0 1rem;
+        }
+
+        .stats-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-item {
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .stat-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 25%;
+            right: 0;
+            height: 50%;
+            width: 1px;
+            background-color: rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-number {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-body);
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: var(--bg-white);
+            padding: 3.5rem 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-normal);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--accent);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition-normal);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 2rem;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--accent-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            transition: var(--transition-normal);
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--accent);
+            color: var(--bg-white);
+            transform: rotateY(180deg);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            background-color: var(--bg-white);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .portfolio-card {
+            background: var(--bg-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .portfolio-img-wrapper {
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .portfolio-card:hover .portfolio-img {
+            transform: scale(1.08);
+        }
+
+        .portfolio-status {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            padding: 0.4rem 1rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--bg-white);
+            z-index: 2;
+            box-shadow: var(--shadow-sm);
+            backdrop-filter: blur(4px);
+        }
+
+        .status-active {
+            background-color: rgba(16, 185, 129, 0.9);
+            /* Emerald Green */
+        }
+
+        .status-sold {
+            background-color: rgba(212, 175, 55, 0.9);
+            /* Gold */
+        }
+
+        .portfolio-content {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .portfolio-price {
+            color: var(--accent-dark);
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .portfolio-title {
+            font-size: 1.25rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .portfolio-features {
+            display: flex;
+            gap: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            color: var(--text-body);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .portfolio-features span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .portfolio-features i {
+            color: var(--accent);
+        }
+
+        /* Portfolio Tabs */
+        .portfolio-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-bottom: 3rem;
+        }
+
+        .tab-btn {
+            padding: 0.75rem 2rem;
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            font-weight: 600;
+            border: 2px solid rgba(0, 0, 0, 0.1);
+            border-radius: 50px;
+            background: transparent;
+            color: var(--text-body);
+            cursor: pointer;
+            transition: var(--transition-normal);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .tab-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent-dark);
+        }
+
+        .tab-btn.active {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--primary);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* Latest Sold Feature Card */
+        .latest-sold-feature {
+            margin-bottom: 3rem;
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--primary);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            min-height: 400px;
+            position: relative;
+        }
+
+        .latest-sold-feature::before {
+            content: 'JUST SOLD';
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            color: var(--primary);
+            padding: 0.5rem 1.5rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-radius: 4px;
+            z-index: 3;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .latest-sold-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .latest-sold-info {
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: var(--text-light);
+        }
+
+        .latest-sold-label {
+            color: var(--accent);
+            font-family: var(--font-sans);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .latest-sold-price {
+            font-family: var(--font-serif);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 0.5rem;
+            line-height: 1;
+        }
+
+        .latest-sold-address {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .latest-sold-meta {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .latest-sold-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .latest-sold-meta i {
+            color: var(--accent);
+        }
+
+        .latest-sold-date {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .latest-sold-date i {
+            color: var(--accent);
+        }
+
+        /* Sold overlay on cards */
+        .sold-date-badge {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            background: rgba(10, 17, 40, 0.85);
+            backdrop-filter: blur(8px);
+            color: var(--text-light);
+            padding: 0.4rem 1rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .sold-date-badge i {
+            color: var(--accent);
+            font-size: 0.75rem;
+        }
+
+        /* Portfolio card hidden by filter */
+        .portfolio-card.hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .latest-sold-feature {
+                grid-template-columns: 1fr;
+            }
+
+            .latest-sold-feature::before {
+                top: 1rem;
+                left: 1rem;
+            }
+
+            .latest-sold-img {
+                height: 250px;
+            }
+
+            .latest-sold-info {
+                padding: 2rem;
+            }
+
+            .latest-sold-price {
+                font-size: 2.25rem;
+            }
+
+            .portfolio-tabs {
+                flex-wrap: wrap;
+            }
+
+            .tab-btn {
+                padding: 0.6rem 1.25rem;
+                font-size: 0.85rem;
+            }
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--bg-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-inner {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-image-inner img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .experience-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: var(--primary);
+            color: var(--accent);
+            padding: 2rem;
+            border-radius: 50%;
+            width: 140px;
+            height: 140px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 4px solid var(--bg-white);
+        }
+
+        .exp-number {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .exp-text {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-list {
+            list-style: none;
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .about-list i {
+            color: var(--accent);
+            background: rgba(212, 175, 55, 0.1);
+            padding: 0.5rem;
+            border-radius: 50%;
+            font-size: 0.8rem;
+        }
+
+        .section-title[style*="text-align: left;"]::after {
+            left: 0;
+            transform: translateX(0);
+        }
+
+        @media (max-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .about-list {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-badge {
+                width: 110px;
+                height: 110px;
+                padding: 1rem;
+                bottom: -10px;
+                right: -10px;
+            }
+
+            .exp-number {
+                font-size: 1.8rem;
+            }
+
+            .exp-text {
+                font-size: 0.7rem;
+            }
+        }
+
+        /* Floating WA */
+        .floating-wa {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: var(--transition-normal);
+            text-decoration: none;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+            color: white;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--text-light);
+            position: relative;
+        }
+
+        .reviews .section-title {
+            color: var(--bg-white);
+        }
+
+        .reviews .section-desc {
+            color: var(--text-muted);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 2.5rem;
+            transition: var(--transition-normal);
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(212, 175, 55, 0.4);
+        }
+
+        .review-icon {
+            font-size: 2.5rem;
+            color: rgba(212, 175, 55, 0.3);
+            margin-bottom: 1rem;
+        }
+
+        .review-stars {
+            color: var(--accent);
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .review-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            font-weight: 300;
+            color: #E2E8F0;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reviewer-line {
+            width: 30px;
+            height: 2px;
+            background-color: var(--accent);
+        }
+
+        .reviewer-name {
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--accent-light);
+        }
+
+        /* CTA / Contact Section */
+        .cta-section {
+            background-color: var(--bg-white);
+            padding: 0 1rem;
+            margin-bottom: -100px;
+            /* Overlap footer */
+            position: relative;
+            z-index: 10;
+        }
+
+        .cta-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80') center/cover;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .cta-overlay {
+            background: linear-gradient(to right, rgba(10, 17, 40, 0.95) 0%, rgba(10, 17, 40, 0.8) 100%);
+            padding: 5rem 4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cta-title {
+            color: var(--bg-white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-desc {
+            color: var(--text-muted);
+            font-size: 1.125rem;
+            margin-bottom: 3rem;
+            max-width: 600px;
+        }
+
+        .contact-methods {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition-normal);
+        }
+
+        .contact-method:hover {
+            background: rgba(212, 175, 55, 0.2);
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .contact-text {
+            color: var(--bg-white);
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--primary);
+            color: var(--text-muted);
+            padding: 150px 0 3rem;
+            /* padding top accounts for overlapping CTA */
+            position: relative;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo img {
+            max-width: 150px;
+            border-radius: 4px;
+            filter: brightness(0.9) contrast(1.2);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--bg-white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: var(--transition-normal);
+        }
+
+        .social-link:hover {
+            background: var(--accent);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            100% {
+                transform: translate(20px, 20px);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-content {
+                gap: 2rem;
+            }
+
+            .hero-text-box h1 {
+                font-size: 3.5rem;
+            }
+
+            .hero-image-wrapper {
+                width: 350px;
+                height: 450px;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item:not(:last-child)::after {
+                width: 50%;
+                height: 1px;
+                right: auto;
+                left: 25%;
+                top: auto;
+                bottom: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text-box h1 {
+                font-size: 3rem;
+            }
+
+            .hero-text-box p {
+                margin: 0 auto 2rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image-box {
+                margin-top: 3rem;
+            }
+
+            .cta-overlay {
+                padding: 3rem 2rem;
+            }
+
+            .contact-methods {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text-box h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .hero-image-wrapper {
+                width: 300px;
+                height: 400px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo">
+                Nigar<span>Sultana</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Expertise</a></li>
+                <li><a href="#portfolio">Properties</a></li>
+                <li><a href="#reviews">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#services" class="mobile-link">Expertise</a></li>
+            <li><a href="#portfolio" class="mobile-link">Properties</a></li>
+            <li><a href="#reviews" class="mobile-link">Testimonials</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-blob-1"></div>
+        <div class="hero-blob-2"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text-box">
+                    <span class="section-subtitle reveal">Premium Real Estate Advisor</span>
+                    <h1 class="reveal" style="transition-delay: 0.1s;">Elevate Your <span>Real Estate Journey</span>
+                    </h1>
+                    <p class="reveal" style="transition-delay: 0.2s;">Delivering exceptional service, unparalleled
+                        market knowledge, and outstanding results for buyers and sellers across New York.</p>
+
+                    <div class="hero-buttons reveal" style="transition-delay: 0.3s;">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Let's Talk</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#portfolio" class="btn btn-outline">
+                            <span>View Portfolio</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-box reveal" style="transition-delay: 0.4s;">
+                    <div class="hero-image-decor"></div>
+                    <div class="hero-image-wrapper">
+                        <img src="profile.jpg" alt="Nigar Sultana Real Estate Professional">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-container reveal">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5.0">0.0</div>
+                    <div class="stat-label">Average Star Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Client Satisfaction (%)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="about-image-inner">
+                        <img src="profile.jpg" alt="Nigar Sultana"
+                            onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop&q=80';">
+                        <div class="experience-badge">
+                            <span class="exp-number">15+</span>
+                            <span class="exp-text">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal" style="transition-delay: 0.2s;">
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title" style="text-align: left;">Your Dedicated Real Estate Partner</h2>
+                    <p class="about-text">With over a decade of experience in the New York real estate market, I pride
+                        myself on delivering uncompromising service and exceptional results for my clients. My approach
+                        is built on a foundation of integrity, deep market knowledge, and a genuine passion for helping
+                        people find their perfect home or investment property.</p>
+                    <p class="about-text">Whether you're a first-time homebuyer navigating the market or a seasoned
+                        investor looking to expand your portfolio, I provide personalized strategies tailored to your
+                        unique goals.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check"></i> Licensed Professional</li>
+                        <li><i class="fa-solid fa-check"></i> Top Performing Agent</li>
+                        <li><i class="fa-solid fa-check"></i> Certified Negotiation Expert</li>
+                        <li><i class="fa-solid fa-check"></i> Multilingual Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Core Expertise</span>
+                <h2 class="section-title">Tailored Real Estate Solutions</h2>
+                <p class="section-desc">Designed to meet your unique goals, whether you are buying your dream home,
+                    selling for maximum value, or strategically investing.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-house-user"></i></div>
+                    <h3>Buyer Representation</h3>
+                    <p>Gain access to exclusive listings, deep market insights, and expert negotiation to secure your
+                        ideal property at the best possible value.</p>
+                </div>
+
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Strategic Selling</h3>
+                    <p>Maximize your property's value with premium marketing, professional staging advice, and targeted
+                        outreach to qualified buyers.</p>
+                </div>
+
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Market Analysis</h3>
+                    <p>Make informed, confident decisions backed by comprehensive, data-driven insights into current
+                        neighborhood trends and valuations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Exclusive Collection</span>
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-desc">Explore my active listings and recently closed properties showcasing a track
+                    record of excellence.</p>
+            </div>
+
+            <!-- Latest Sold Highlight -->
+            <a href="https://www.zillow.com/homedetails/111-23-120th-St-South-Ozone-Park-NY-11420/32186712_zpid/"
+                target="_blank" class="latest-sold-feature reveal" style="text-decoration:none;">
+                <img src="https://maps.googleapis.com/maps/api/streetview?location=15124+82nd+St%2C+Howard+Beach%2C+NY+11414&size=960x720&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=7OSOTXbx2P0M8oTt5hZPTdqYowo="
+                    alt="Latest Sold Property" class="latest-sold-img" loading="lazy">
+                <div class="latest-sold-info">
+                    <div class="latest-sold-label">Latest Transaction</div>
+                    <div class="latest-sold-price">$997,600</div>
+                    <div class="latest-sold-address">15124 82nd St, Howard Beach, NY 11414</div>
+                    <div class="latest-sold-meta">
+                        <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                        <span><i class="fa-solid fa-ruler-combined"></i> 1,200 sqft</span>
+                    </div>
+                    <div class="latest-sold-date">
+                        <i class="fa-solid fa-calendar-check"></i> Closed April 2026 &mdash; Sold above asking price
+                    </div>
+                </div>
+            </a>
+
+            <!-- Filter Tabs -->
+            <div class="portfolio-tabs reveal">
+                <button class="tab-btn active" data-filter="all">All Properties</button>
+                <button class="tab-btn" data-filter="active">For Sale</button>
+                <button class="tab-btn" data-filter="sold">Recently Sold</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Active Listing 1 -->
+                <a href="https://www.zillow.com/homedetails/19022-111th-Rd-Saint-Albans-NY-11412/32156414_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="active">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-active">For Sale</span>
+                        <img src="https://photos.zillowstatic.com/fp/0198537a6b25c331fb0e21d2b18baab0-cc_ft_960.webp"
+                            alt="19022 111th Rd, Saint Albans" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$699,000</div>
+                        <h3 class="portfolio-title">19022 111th Rd, Saint Albans, NY 11412</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2.5 Baths</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Active Listing 2 -->
+                <a href="https://www.zillow.com/homedetails/133-17-114th-Pl-South-Ozone-Park-NY-11420/32185249_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="active" style="transition-delay: 0.1s;">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-active">For Sale</span>
+                        <img src="https://maps.googleapis.com/maps/api/streetview?location=11032+160th+St%2C+Jamaica%2C+NY+11433&size=960x720&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=xbu5EANbW-kxWSxhBiVIIfx0QTE="
+                            alt="133-17 114th Pl, South Ozone Park" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$810,000</div>
+                        <h3 class="portfolio-title">11032 160th St, Jamaica, NY 11433</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Active Listing 3 (NEW) -->
+                <a href="https://www.zillow.com/homedetails/9744-81st-St-Ozone-Park-NY-11416/32177063_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="active" style="transition-delay: 0.2s;">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-active">For Sale</span>
+                        <img src="https://maps.googleapis.com/maps/api/streetview?location=13017+131st+Ave%2C+South+Ozone+Park%2C+NY+11420&size=960x720&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=PqzWOerCFiZbCb-l6d1h39eZmUw="
+                            alt="9744 81st St, Ozone Park" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$647,200</div>
+                        <h3 class="portfolio-title">9744 81st St, Ozone Park, NY 11416</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-building"></i> Duplex</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Sold 1 -->
+                <a href="https://www.zillow.com/homedetails/111-23-120th-St-South-Ozone-Park-NY-11420/32186712_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="sold">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-sold">Sold</span>
+                        <div class="sold-date-badge"><i class="fa-solid fa-calendar"></i> Apr 2026</div>
+                        <img src="https://maps.googleapis.com/maps/api/streetview?location=15124+82nd+St%2C+Howard+Beach%2C+NY+11414&size=960x720&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=7OSOTXbx2P0M8oTt5hZPTdqYowo="
+                            alt="111-23 120th St, South Ozone Park" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$997,600</div>
+                        <h3 class="portfolio-title">15124 82nd St, Howard Beach, NY 11414</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Sold 2 -->
+                <a href="https://www.zillow.com/homedetails/92-15-107th-Ave-Ozone-Park-NY-11417/32168535_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="sold" style="transition-delay: 0.1s;">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-sold">Sold</span>
+                        <div class="sold-date-badge"><i class="fa-solid fa-calendar"></i> Mar 2026</div>
+                        <img src="https://maps.googleapis.com/maps/api/streetview?location=15124+82nd+St%2C+Howard+Beach%2C+NY+11414&size=960x720&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=7OSOTXbx2P0M8oTt5hZPTdqYowo="
+                            alt="92-15 107th Ave, Ozone Park" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$685,000</div>
+                        <h3 class="portfolio-title">92-15 107th Ave, Ozone Park, NY 11417</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Sold 3 -->
+                <a href="https://www.zillow.com/homedetails/89-14-215th-St-Queens-Village-NY-11427/32145322_zpid/"
+                    target="_blank" class="portfolio-card reveal" data-type="sold" style="transition-delay: 0.2s;">
+                    <div class="portfolio-img-wrapper">
+                        <span class="portfolio-status status-sold">Sold</span>
+                        <div class="sold-date-badge"><i class="fa-solid fa-calendar"></i> Jan 2026</div>
+                        <img src="https://maps.googleapis.com/maps/api/staticmap?mobile=false&sensor=true&maptype=satellite&size=960x720&zoom=17&center=40.716796875,-73.75849914550781&key=AIzaSyBWYJWCA8FNMQvSe_k3LKfDGJaEgdKwsco&&signature=DDc26OeLH3IiF88XnMZlmec1CS8="
+                            alt="89-14 215th St, Queens Village" class="portfolio-img" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-price">$745,000</div>
+                        <h3 class="portfolio-title">89-14 215th St, Queens Village, NY 11427</h3>
+                        <div class="portfolio-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2.5 Baths</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding" id="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Client Success Stories</span>
+                <h2 class="section-title">Words of Appreciation</h2>
+                <p class="section-desc">Don't just take my word for it. Read what my clients have experienced during
+                    their real estate journeys with me.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card reveal">
+                    <i class="fa-solid fa-quote-left review-icon"></i>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Working with Nigar Sultana was an absolute pleasure. She is incredibly
+                        responsive, always kept me informed, and is very professional and sincere throughout the entire
+                        process."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-line"></div>
+                        <div class="reviewer-name">Humira Mou</div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card reveal" style="transition-delay: 0.1s;">
+                    <i class="fa-solid fa-quote-left review-icon"></i>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Nigar Sultana is an outstanding realtor. Her compassion, thorough knowledge
+                        of the market, and willingness to go the extra mile made my home-buying journey seamless."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-line"></div>
+                        <div class="reviewer-name">Golam Bhuiyan</div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card reveal" style="transition-delay: 0.2s;">
+                    <i class="fa-solid fa-quote-left review-icon"></i>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"The Best Real Estate Agent ever. She was very knowledgeable and
+                        professional. Handled the whole process with patience and determination. I definitely recommend
+                        her."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-line"></div>
+                        <div class="reviewer-name">Farhana Afrin</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-container reveal">
+                <div class="cta-overlay">
+                    <h2 class="cta-title">Ready to Make Your Next Move?</h2>
+                    <p class="cta-desc">Reach out today for a complimentary, confidential consultation to discuss your
+                        unique real estate needs and goals.</p>
+
+                    <div class="contact-methods">
+                        <a href="tel:9295619226" class="contact-method">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <span class="contact-text">(929) 561-9226</span>
+                        </a>
+                        <a href="mailto:Sultana.realtor@outlook.com" class="contact-method">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <span class="contact-text">Sultana.realtor@outlook.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <!-- Kept original brand image structure -->
+                    <img src="brand.jpg" alt="Nigar Sultana Brand" onerror="this.style.display='none';">
+                </div>
+
+                <p style="max-width: 400px;">Serving the Greater New York Metro Area with dedication, integrity, and
+                    premium real estate expertise.</p>
+
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Nigar Sultana Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let isMenuOpen = false;
+
+        function toggleMenu() {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.style.display = 'flex';
+                // Small delay to allow display flex to apply before opacity transition
+                setTimeout(() => {
+                    mobileMenu.classList.add('active');
+                }, 10);
+                menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            } else {
+                mobileMenu.classList.remove('active');
+                setTimeout(() => {
+                    mobileMenu.style.display = 'none';
+                }, 300); // Wait for transition
+                menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Intersection Observer for scroll animations
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+
+                    // Animate numbers if it's the stats section
+                    if (entry.target.classList.contains('stats-container') && !entry.target.hasAttribute('data-counted')) {
+                        const counters = entry.target.querySelectorAll('.stat-number');
+                        counters.forEach(counter => {
+                            const updateCount = () => {
+                                const target = parseFloat(counter.getAttribute('data-target'));
+                                const count = parseFloat(counter.innerText);
+                                const speed = 60; // Lower is faster
+
+                                const inc = target / speed;
+
+                                if (count < target) {
+                                    if (target % 1 !== 0) {
+                                        counter.innerText = (count + inc).toFixed(1);
+                                    } else {
+                                        counter.innerText = Math.ceil(count + inc);
+                                    }
+                                    setTimeout(updateCount, 20);
+                                } else {
+                                    if (target % 1 !== 0) {
+                                        counter.innerText = target.toFixed(1);
+                                    } else {
+                                        counter.innerText = target;
+                                    }
+                                }
+                            };
+                            updateCount();
+                        });
+                        entry.target.setAttribute('data-counted', 'true');
+                    }
+
+                    // Optional: unobserve after revealing
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        revealElements.forEach(element => {
+            observer.observe(element);
+        });
+
+        // Portfolio Filter Tabs
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const portfolioCards = document.querySelectorAll('#portfolioGrid .portfolio-card');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active tab
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-type') === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/19295619226" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>
